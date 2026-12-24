@@ -8,10 +8,9 @@
 
 ## 🛠 План будущих обновлений (Roadmap)
 * [x] **v1.1:** Точный расчёт времени с точностью до секунды.
-* [ ] **v2.0:** Графический интерфейс (окно с полями ввода и кнопками на Tkinter).
-* [ ] **v2.1:** Защита от нажатия кнопок при пустых полях.
-* [ ] **v2.2:** Смена цвета фона и добавление тёмной темы.
-* [ ] **v3.0:** Сборка в готовый `.exe` файл для запуска на любом ПК.
+* [x] **v2.0:** Графический интерфейс (окно с полями ввода и кнопками на Tkinter).
+* [x] **v2.1:** Защита от нажатия кнопок при пустых полях.
+* [x] **v3.0:** Сборка в готовый `.exe` файл для запуска на любом ПК.
 
 # Video Speed Calculator (EN) ⏱️
 
@@ -23,7 +22,6 @@ A simple and handy Python calculator to quickly calculate watch time for videos,
 
 ## 🛠 Roadmap
 * [x] **v1.1:** Exact time calculation down to the second.
-* [ ] **v2.0:** Graphical user interface (window with input fields and buttons using Tkinter).
-* [ ] **v2.1:** Protection against clicking buttons when input fields are empty.
-* [ ] **v2.2:** Custom background color and dark theme support.
-* [ ] **v3.0:** Packaging into a standalone `.exe` file for Windows.
+* [x] **v2.0:** Graphical user interface (window with input fields and buttons using Tkinter).
+* [x] **v2.1:** Protection against clicking buttons when input fields are empty.
+* [x] **v3.0:** Packaging into a standalone `.exe` file for Windows.
